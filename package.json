@@ -1,0 +1,31 @@
+{
+  "name": "rotate-selections",
+  "displayName": "Rotate Selections",
+  "description": "Rotate the contents of a multi-cursor selection.",
+  "repository": "https://github.com/Kerdek/Rotate-Selections-VS-Code.git",
+  "publisher": "https://github.com/Kerdek",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.85.0" },
+  "categories": [
+    "Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [{
+      "command": "rotateSelections.rotate",
+      "title": "Rotate Selections" }],
+    "keybindings": [{
+      "command": "rotateSelections.rotate",
+      "key": "ctrl+alt+s",
+      "mac": "cmd+alt+s",
+      "when": "editorTextFocus && editorHasMultipleSelections" } ],
+    "menus": {
+      "editor/context": [{
+        "command": "rotateSelections.rotate",
+        "when": "editorHasMultipleSelections",
+        "group": "9_cutcopypaste" }] } },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.7.1",
+    "typescript": "^5.9.3" } }

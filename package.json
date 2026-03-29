@@ -3,7 +3,6 @@
   "displayName": "Rotate Selections",
   "description": "Rotate the contents of multiple selections.",
   "repository": "https://github.com/Kerdek/Rotate-Selections-VS-Code.git",
-  "publisher": "https://github.com/Kerdek",
   "version": "1.0.0",
   "engines": {
     "vscode": "^1.85.0" },

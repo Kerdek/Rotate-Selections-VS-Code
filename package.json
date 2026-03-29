@@ -1,7 +1,7 @@
 {
   "name": "rotate-selections",
   "displayName": "Rotate Selections",
-  "description": "Rotate the contents of a multi-cursor selection.",
+  "description": "Rotate the contents of multiple selections.",
   "repository": "https://github.com/Kerdek/Rotate-Selections-VS-Code.git",
   "publisher": "https://github.com/Kerdek",
   "version": "1.0.0",
